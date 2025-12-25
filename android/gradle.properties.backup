@@ -1,0 +1,6 @@
+# Gradle properties for Android build
+
+# Node.js configuration - helps Gradle find node
+org.gradle.project.nodejs.dir=/opt/homebrew
+systemProp.org.gradle.project.nodejs.dir=/opt/homebrew
+
